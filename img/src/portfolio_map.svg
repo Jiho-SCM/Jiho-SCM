@@ -1,56 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
-  <rect width="1200" height="560" rx="16" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 560" font-family="'Noto Sans CJK KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+  <rect width="1400" height="560" rx="16" fill="#ffffff"/>
   <text x="60" y="60" font-size="28" font-weight="700" fill="#1F2A44">수입 물류의 흐름을 따라, 손이 가던 일을 하나씩 바꿨습니다</text>
   <text x="60" y="92" font-size="17" fill="#5B6475">해외 공장에서 배가 출발해 고객에게 배송되기까지, 단계마다 직접 만든 도구가 있습니다</text>
 
   <!-- stage labels -->
   <g font-size="15" fill="#8A93A3" text-anchor="middle">
-    <text x="190" y="136">① 배가 바다 위에</text>
-    <text x="465" y="136">② 서류가 도착</text>
-    <text x="740" y="136">③ 항구 → 물류센터</text>
-    <text x="1015" y="136">④ 영업이 일정 문의</text>
+    <text x="183" y="136">① 배가 바다 위에</text>
+    <text x="441" y="136">② 서류가 도착</text>
+    <text x="699" y="136">③ 항구 → 물류센터</text>
+    <text x="957" y="136">④ 영업이 일정 문의</text>
+    <text x="1215" y="136">⑤ 외근·현장에서 휴대폰으로</text>
   </g>
   <g stroke="#C3CCDA" stroke-width="3" fill="#C3CCDA">
-    <line x1="60" y1="150" x2="1130" y2="150"/><path d="M1140 150 l-12 -7 v14z"/>
+    <line x1="60" y1="150" x2="1330" y2="150"/><path d="M1340 150 l-12 -7 v14z"/>
   </g>
-  <g fill="#1F3A6B"><circle cx="190" cy="150" r="7"/><circle cx="465" cy="150" r="7"/><circle cx="740" cy="150" r="7"/><circle cx="1015" cy="150" r="7"/></g>
+  <g fill="#1F3A6B"><circle cx="183" cy="150" r="7"/><circle cx="441" cy="150" r="7"/><circle cx="699" cy="150" r="7"/><circle cx="957" cy="150" r="7"/><circle cx="1215" cy="150" r="7"/></g>
 
   <!-- cards -->
   <g>
-    <rect x="60" y="175" width="260" height="190" rx="14" fill="#EEF3FB" stroke="#C9D6EE"/>
-    <text x="82" y="212" font-size="20" font-weight="700" fill="#1F2A44">선적 일정 자동 반영</text>
-    <text x="82" y="240" font-size="15" fill="#5B6475">Cargo Tracking</text>
-    <text x="82" y="276" font-size="16" fill="#3D4657">바뀐 출항·도착일을</text>
-    <text x="82" y="300" font-size="16" fill="#3D4657">관리 엑셀에 자동 반영</text>
-    <text x="82" y="345" font-size="22" font-weight="800" fill="#23794A">누락 월 20건 → 0건</text>
+    <rect x="60" y="175" width="246" height="190" rx="14" fill="#EEF3FB" stroke="#C9D6EE"/>
+    <text x="80" y="212" font-size="20" font-weight="700" fill="#1F2A44">선적 일정 자동 반영</text>
+    <text x="80" y="240" font-size="15" fill="#5B6475">Cargo Tracking</text>
+    <text x="80" y="276" font-size="16" fill="#3D4657">바뀐 출항·도착일을</text>
+    <text x="80" y="300" font-size="16" fill="#3D4657">관리 엑셀에 자동 반영</text>
+    <text x="80" y="345" font-size="21" font-weight="800" fill="#23794A">누락 월 20건 → 0건</text>
 
-    <rect x="335" y="175" width="260" height="190" rx="14" fill="#EEF3FB" stroke="#C9D6EE"/>
-    <text x="357" y="212" font-size="20" font-weight="700" fill="#1F2A44">인보이스 자동 입력</text>
-    <text x="357" y="240" font-size="15" fill="#5B6475">Invoice Automation</text>
-    <text x="357" y="276" font-size="16" fill="#3D4657">폴더에 넣으면 컨테이너·</text>
-    <text x="357" y="300" font-size="16" fill="#3D4657">모델·수량을 자동 입력</text>
-    <text x="357" y="345" font-size="22" font-weight="800" fill="#23794A">건당 3분 → 10초</text>
+    <rect x="318" y="175" width="246" height="190" rx="14" fill="#EEF3FB" stroke="#C9D6EE"/>
+    <text x="338" y="212" font-size="20" font-weight="700" fill="#1F2A44">인보이스 자동 입력</text>
+    <text x="338" y="240" font-size="15" fill="#5B6475">Invoice Automation</text>
+    <text x="338" y="276" font-size="16" fill="#3D4657">폴더에 넣으면 컨테이너·</text>
+    <text x="338" y="300" font-size="16" fill="#3D4657">모델·수량을 자동 입력</text>
+    <text x="338" y="345" font-size="21" font-weight="800" fill="#23794A">건당 3분 → 10초</text>
 
-    <rect x="610" y="175" width="260" height="190" rx="14" fill="#EEF3FB" stroke="#C9D6EE"/>
-    <text x="632" y="212" font-size="20" font-weight="700" fill="#1F2A44">컨테이너 입고 배정</text>
-    <text x="632" y="240" font-size="15" fill="#5B6475">Container Allocation</text>
-    <text x="632" y="276" font-size="16" fill="#3D4657">어느 센터에 며칠에</text>
-    <text x="632" y="300" font-size="16" fill="#3D4657">들일지 규칙으로 자동 배정</text>
-    <text x="632" y="345" font-size="22" font-weight="800" fill="#23794A">마감 넘김 495 → 87대</text>
+    <rect x="576" y="175" width="246" height="190" rx="14" fill="#EEF3FB" stroke="#C9D6EE"/>
+    <text x="596" y="212" font-size="20" font-weight="700" fill="#1F2A44">컨테이너 입고 배정</text>
+    <text x="596" y="240" font-size="15" fill="#5B6475">Container Allocation</text>
+    <text x="596" y="276" font-size="16" fill="#3D4657">어느 센터에 며칠에</text>
+    <text x="596" y="300" font-size="16" fill="#3D4657">들일지 규칙으로 자동 배정</text>
+    <text x="596" y="345" font-size="21" font-weight="800" fill="#23794A">마감 넘김 495 → 87대</text>
 
-    <rect x="885" y="175" width="255" height="190" rx="14" fill="#EEF3FB" stroke="#C9D6EE"/>
-    <text x="907" y="212" font-size="20" font-weight="700" fill="#1F2A44">일정 조회 챗봇</text>
-    <text x="907" y="240" font-size="15" fill="#5B6475">SCM Chatbot</text>
-    <text x="907" y="276" font-size="16" fill="#3D4657">영업이 모델명만 치면</text>
-    <text x="907" y="300" font-size="16" fill="#3D4657">입항·입고일을 바로 확인</text>
-    <text x="907" y="345" font-size="22" font-weight="800" fill="#23794A">조회 10초 → 2초</text>
+    <rect x="834" y="175" width="246" height="190" rx="14" fill="#EEF3FB" stroke="#C9D6EE"/>
+    <text x="854" y="212" font-size="20" font-weight="700" fill="#1F2A44">일정 조회 챗봇</text>
+    <text x="854" y="240" font-size="15" fill="#5B6475">SCM Chatbot</text>
+    <text x="854" y="276" font-size="16" fill="#3D4657">영업이 모델명만 치면</text>
+    <text x="854" y="300" font-size="16" fill="#3D4657">입항·입고일을 바로 확인</text>
+    <text x="854" y="345" font-size="21" font-weight="800" fill="#23794A">조회 10초 → 2초</text>
+
+    <rect x="1092" y="175" width="246" height="190" rx="14" fill="#FFF6EC" stroke="#F2C996"/>
+    <rect x="1276" y="189" width="48" height="24" rx="12" fill="#E8792B"/><text x="1300" y="206" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">NEW</text>
+    <text x="1112" y="212" font-size="20" font-weight="700" fill="#1F2A44">SCM 모바일 앱</text>
+    <text x="1112" y="240" font-size="15" fill="#5B6475">SCM Mobile App</text>
+    <text x="1112" y="276" font-size="16" fill="#3D4657">영업·물류센터가 휴대폰으로</text>
+    <text x="1112" y="300" font-size="16" fill="#3D4657">재고·입고·이송 일정 확인</text>
+    <text x="1112" y="345" font-size="21" font-weight="800" fill="#C05A12">16명 파일럿 운영 중</text>
+
   </g>
 
   <!-- umbrella -->
-  <rect x="60" y="395" width="1080" height="110" rx="14" fill="#1F3A6B"/>
+  <rect x="60" y="395" width="1280" height="110" rx="14" fill="#1F3A6B"/>
   <text x="88" y="436" font-size="15" fill="#B9C6E0">전체를 잇는 다음 단계 · E2E Cost Optimization</text>
   <text x="88" y="474" font-size="23" font-weight="700" fill="#ffffff">수입부터 고객까지 물류비 절감 알고리즘</text>
-  <text x="1112" y="452" font-size="17" fill="#B9C6E0" text-anchor="end">2026년 실데이터 검증: 운송비 100원 중</text>
-  <text x="1112" y="486" font-size="26" font-weight="800" fill="#7FE0A6" text-anchor="end">9~11원 절감 가능 · 2027년 1월 적용</text>
+  <text x="1312" y="452" font-size="17" fill="#B9C6E0" text-anchor="end">2026년 실데이터 검증: 운송비 100원 중</text>
+  <text x="1312" y="486" font-size="26" font-weight="800" fill="#7FE0A6" text-anchor="end">9~11원 절감 가능 · 2027년 1월 적용</text>
   <text x="60" y="535" font-size="15" fill="#8A93A3">성과 숫자는 각 프로젝트 README의 실제 운영·검증 결과입니다. 공개 저장소에는 회사 원본 데이터가 없습니다.</text>
 </svg>

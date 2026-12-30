@@ -14,13 +14,15 @@
 | [**인보이스 자동 입력**](https://github.com/Jiho-SCM/SCM_Invoice-automation) | 수입 인보이스를 폴더에 넣으면 관리 엑셀에 자동 입력 | 건당 **3분 → 10초**, 입력 오류 월 2회 → 0회 |
 | [**선적 일정 자동 반영**](https://github.com/Jiho-SCM/SCM_Cargo_Tracking) | 포워더 3곳의 출항·도착 일정 변경을 자동 반영 | 누락·오기 **월 20건 → 0건**, 매일 10분 → 1분 |
 | [**일정 조회 챗봇**](https://github.com/Jiho-SCM/SCM_Chatbot) | 영업이 모델명만 치면 입항·입고 일정을 바로 확인 | 조회 **10초 → 2초**, 물류팀 문의 월 30회+ → 26일간 5회 |
+| [**SCM 모바일 앱**](https://github.com/Jiho-SCM/SCM_Mobile-App) 🆕 | 영업·물류센터 직원이 휴대폰으로 재고·PO·입항·입고·컨테이너 이송 일정 확인 (안드로이드) | 기획 6일 만에 **16명 파일럿** 운영 중, 서버비 **0원**, 현장 의견으로 6번 업데이트 |
 
 ### 일하는 방식
 
 - **현업 규칙을 먼저 글로 정리합니다.** 담당자 머릿속의 판단 기준을 업무 규칙으로 적고, 그 규칙을 코드로 옮깁니다.
 - **애매하면 멈추게 만듭니다.** 확신이 없는 건은 자동으로 고치지 않고 "확인 필요"로 남깁니다. 저장 전에는 항상 백업합니다.
+- **작게 만들어 현장에 먼저 보여 줍니다.** 시안을 실제 데이터로 만들어 보여 주고, 사용자 의견을 짧은 주기로 반영합니다.
 - **효과는 숫자로, 한계도 함께 적습니다.** 잘 된 것만이 아니라 안 된 경우와 그 이유도 README에 남깁니다.
 
 ### 사용 기술
 
-Python · pandas · scikit-learn · PyTorch · openpyxl · Excel VBA · pytest
+Python · pandas · scikit-learn · PyTorch · openpyxl · Excel VBA · pytest · JavaScript · Capacitor(Android) · Firebase
